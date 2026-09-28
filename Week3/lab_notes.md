@@ -1,0 +1,1 @@
+Verification Results: faculty2 successfully gained read/write access to /facultydata. student4 successfully gained read access to /studentdata but was denied write access, confirming permissions are properly configured. 
